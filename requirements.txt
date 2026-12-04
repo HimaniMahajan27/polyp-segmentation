@@ -1,0 +1,14 @@
+
+opencv-python-headless
+streamlit
+torch
+torchvision
+opencv-python
+Pillow
+numpy
+scipy
+scikit-learn
+scikit-image
+pandas
+matplotlib
+plotly
